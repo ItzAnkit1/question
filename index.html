@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Little Question 💗</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+
+    <div class="hearts" id="hearts"></div>
+
+    <main class="container">
+
+        <section class="card">
+
+            <!-- FIRST SCREEN -->
+            <div id="firstScreen">
+
+                <div class="badge">
+                    A little question for you 💌
+                </div>
+
+                <div class="emoji">🌷</div>
+
+                <h1>
+                    Hey,
+                    <span>Beautiful.</span>
+                </h1>
+
+                <p class="intro">
+                    I've been meaning to ask you something...
+                    and I figured a normal text message wasn't good enough.
+                </p>
+
+                <button class="reveal-btn" id="revealBtn">
+                    There's something I want to tell you
+                    <span>→</span>
+                </button>
+
+            </div>
+
+
+            <!-- PROPOSAL SCREEN -->
+            <div class="message" id="message">
+
+                <div class="divider">
+                    <span>♡</span>
+                </div>
+
+                <p>
+                    Somewhere along the way, you became someone
+                    I genuinely look forward to talking to.
+                </p>
+
+                <p>
+                    I don't want to make this complicated or put
+                    pressure on you. I just want to be honest about
+                    how I feel.
+                </p>
+
+                <h2>
+                    I really like you. ❤️
+                </h2>
+
+                <p class="question">
+                    Would you like to give us a chance?
+                </p>
+
+                <div class="buttons">
+
+                    <button class="yes-btn" id="yesBtn">
+                        Yes ❤️
+                    </button>
+
+                    <button class="no-btn" id="noBtn">
+                        Maybe not
+                    </button>
+
+                </div>
+
+                <p class="small-text">
+                    Whatever your answer is, I'll respect it.
+                </p>
+
+            </div>
+
+
+            <!-- SECOND QUESTION -->
+            <div class="second-question" id="secondQuestion">
+
+                <div class="emoji">🥺</div>
+
+                <h2>
+                    Do you really
+                    <span>not like me?</span>
+                </h2>
+
+                <p>
+                    Just asking one last time...
+                    maybe there's a tiny chance? 👀
+                </p>
+
+                <div class="buttons">
+
+                    <button class="yes-btn" id="unfortunatelyBtn">
+                        Unfortunately, no
+                    </button>
+
+                    <button class="no-btn" id="goBackBtn">
+                        ← Go back
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- YES RESPONSE -->
+            <div class="response" id="response">
+
+                <div class="response-heart">
+                    💗
+                </div>
+
+                <h2>
+                    You just made me really happy.
+                </h2>
+
+                <p>
+                    I guess this little website had the ending
+                    I was really hoping for. :)
+                </p>
+
+                <button onclick="location.reload()" class="again-btn">
+                    Replay ✨
+                </button>
+
+            </div>
+
+
+            <!-- NO RESPONSE -->
+            <div class="no-response" id="noResponse">
+
+                <div class="response-heart">
+                    🌷
+                </div>
+
+                <h2>
+                    Fair enough.
+                </h2>
+
+                <p>
+                    Thank you for being honest with me.
+                    I really do appreciate it. ❤️
+                </p>
+
+                <button onclick="location.reload()" class="again-btn">
+                    Back to the beginning
+                </button>
+
+            </div>
+
+        </section>
+
+        <footer>
+            Made with a little courage & a lot of curiosity 💗
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
